@@ -5,7 +5,7 @@ def lin ():
 
 
 lin()
-print('------------------ BEM VINDO A INTRANET DA SUA EMPRESA "MALEO" ------------------')
+print('------------------ BEM VINDO A INTRANET DA SUA EMPRESA " " -----------------')
 lin()
 print("------------------ A SEGUIR RESPONDA ALGUMAS PERGUNTAS PARA QUE POSSAMOS CALCULAR A QUANTIDADE DE CARBONO PRODUZIDO PELA SUA EMPRESA ------------------")
 lin()
